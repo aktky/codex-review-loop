@@ -1,4 +1,4 @@
-# Codex Review Loop with Rigg
+# Codex Review Loop with [Rigg](https://github.com/tryrigg/rigg)
 
 Automated code review loop: Codex reviews your code, Claude fixes the findings, repeat until clean.
 
@@ -28,7 +28,7 @@ structured JSON result and decides whether to loop.
 
 ## Setup
 
-### 1. Install Rigg
+### 1. Install [Rigg](https://github.com/tryrigg/rigg)
 
 ```bash
 curl -fsSL https://tryrigg.com/install | bash
