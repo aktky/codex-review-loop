@@ -4,6 +4,7 @@ steps:
     type: codex
     with:
       kind: review
+      model: gpt-5.4
       target:
         type: uncommitted
 
@@ -11,6 +12,7 @@ steps:
     if: ${{ len(steps.review.result.findings) > 0 }}
     type: claude
     with:
+      model: claude-opus-4-6
       permission_mode: accept_edits
       prompt: |
         Fix these code review findings:
