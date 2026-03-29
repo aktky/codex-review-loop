@@ -1,0 +1,17 @@
+id: codex-review-fix
+steps:
+  - id: review
+    type: codex
+    with:
+      kind: review
+      target:
+        type: uncommitted
+
+  - id: fix
+    if: ${{ len(steps.review.result.findings) > 0 }}
+    type: claude
+    with:
+      permission_mode: accept_edits
+      prompt: |
+        Fix these code review findings:
+        ${{ toJSON(steps.review.result.findings) }}
